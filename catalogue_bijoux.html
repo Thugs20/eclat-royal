@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light" data-lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catalogue — Éclat Royal</title>
+  <link rel="stylesheet" href="css_bijoux.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet"/>
+</head>
+<body>
+<div class="c-dot" id="cDot"></div>
+<div class="c-ring" id="cRing"></div>
+
+<header class="header" id="header">
+  <div class="hdr-bar">
+    <a class="logo" href="index.html">
+      <svg class="logo-ico" viewBox="0 0 28 24" fill="none">
+        <polygon points="14,1 27,7 27,17 14,23 1,17 1,7" stroke="url(#lgC)" stroke-width="1.5"/>
+        <defs><linearGradient id="lgC" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7D4FFE"/><stop offset="100%" stop-color="#FF9CB6"/></linearGradient></defs>
+      </svg>
+      <span class="logo-name">Éclat Royal</span>
+    </a>
+    <nav class="d-nav" id="dNav">
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <a href="catalogue_bijoux.html" class="active" data-i18n="nav.catalogue">Catalogue</a>
+      <a href="index.html#about" data-i18n="nav.about">Maison</a>
+      <a href="index.html#savoir" data-i18n="nav.craft">Savoir-Faire</a>
+      <a href="index.html#testi" data-i18n="nav.testi">Avis</a>
+      <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="d-ctrl" id="dCtrl">
+      <div class="lw" id="lwD"><button class="lb" id="lbD"><span id="lfD">🇫🇷</span><span id="lcD">FR</span><svg class="arr" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></button><div class="ldrop" id="ldropD"><button class="lo active" data-lang="fr">🇫🇷 Français</button><button class="lo" data-lang="en">🇬🇧 English</button><button class="lo" data-lang="yo">🇳🇬 Yorùbá</button><button class="lo" data-lang="gn">🇧🇯 Goun</button><button class="lo" data-lang="es">🇪🇸 Español</button><button class="lo" data-lang="de">🇩🇪 Deutsch</button></div></div>
+      <button class="tb" id="tbD" aria-label="Thème"><span class="ts">☀️</span><span class="tm">🌙</span><span class="tk"></span></button>
+    </div>
+    <div class="m-ctrl" id="mCtrl">
+      <div class="lw" id="lwM2"><button class="lb lb-sm" id="lbM2"><span id="lfM2">🇫🇷</span><svg class="arr" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></button><div class="ldrop ldrop-down" id="ldropM2"><button class="lo active" data-lang="fr">🇫🇷 Français</button><button class="lo" data-lang="en">🇬🇧 English</button><button class="lo" data-lang="yo">🇳🇬 Yorùbá</button><button class="lo" data-lang="gn">🇧🇯 Goun</button><button class="lo" data-lang="es">🇪🇸 Español</button><button class="lo" data-lang="de">🇩🇪 Deutsch</button></div></div>
+      <button class="tb tb-sm" id="tbM2" aria-label="Thème"><span class="ts">☀️</span><span class="tm">🌙</span><span class="tk"></span></button>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drw-head"><span class="logo-name" style="font-family:'DM Serif Display',serif">Menu</span><button class="drw-close" id="drwClose">✕</button></div>
+    <nav class="drw-nav"><a href="index.html" data-i18n="nav.home">Accueil</a><a href="catalogue_bijoux.html" data-i18n="nav.catalogue">Catalogue</a><a href="index.html#about" data-i18n="nav.about">Maison</a><a href="index.html#savoir" data-i18n="nav.craft">Savoir-Faire</a><a href="index.html#testi" data-i18n="nav.testi">Avis</a><a href="index.html#contact" data-i18n="nav.contact">Contact</a><a href="index.html#portfolio" data-i18n="nav.portfolio">Portfolio Dev</a></nav>
+  </div>
+  <div class="drw-overlay" id="drwOverlay"></div>
+</header>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="ph-orbs" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div></div>
+  <div class="ph-content">
+    <p class="sec-lbl" style="color:var(--vi-lt)">◆ Éclat Royal</p>
+    <h1 data-i18n="cat.page.ttl">Notre Catalogue</h1>
+    <p data-i18n="cat.page.sub">Découvrez toutes nos pièces — filtrées par catégorie, prix et matière.</p>
+  </div>
+</div>
+
+<!-- CATALOGUE -->
+<section class="section">
+  <div class="filter-bar">
+    <div class="filter-cats" id="filterCats">
+      <button class="fcat active" data-cat="all" data-i18n="fcat.all">Tout voir</button>
+      <button class="fcat" data-cat="fiancailles" data-i18n="cat1.n">Fiançailles</button>
+      <button class="fcat" data-cat="mariage" data-i18n="cat2.n">Mariage</button>
+      <button class="fcat" data-cat="chaines" data-i18n="cat3.n">Chaînes</button>
+      <button class="fcat" data-cat="bracelets" data-i18n="cat4.n">Bracelets</button>
+      <button class="fcat" data-cat="oreilles" data-i18n="cat5.n">Boucles</button>
+      <button class="fcat" data-cat="hommes" data-i18n="cat6.n">Homme</button>
+    </div>
+    <div class="filter-sort">
+      <label data-i18n="sort.lbl">Trier par</label>
+      <select id="sortSel">
+        <option value="default" data-i18n="sort.def">Par défaut</option>
+        <option value="price-asc" data-i18n="sort.pa">Prix ↑</option>
+        <option value="price-desc" data-i18n="sort.pd">Prix ↓</option>
+        <option value="name" data-i18n="sort.nm">Nom A–Z</option>
+      </select>
+    </div>
+  </div>
+  <div class="prod-grid" id="prodGrid"></div>
+  <p class="no-results" id="noRes" style="display:none" data-i18n="cat.none">Aucun bijou dans cette catégorie.</p>
+</section>
+
+<div class="port-badge"><span>◆</span> <span data-i18n="dev.badge">PROJET PORTFOLIO</span> — <a href="index_bijoux.html#portfolio" data-i18n="port.see">Voir les détails</a></div>
+
+<footer class="footer">
+  <div class="footer-glow" aria-hidden="true"></div>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="fb"><a class="logo" href="index.html"><svg class="logo-ico" viewBox="0 0 28 24" fill="none"><polygon points="14,1 27,7 27,17 14,23 1,17 1,7" stroke="url(#lgFC)" stroke-width="1.5"/><defs><linearGradient id="lgFC" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7D4FFE"/><stop offset="100%" stop-color="#FF9CB6"/></linearGradient></defs></svg><span class="logo-name">Éclat Royal</span></a><p data-i18n="foot.tg">L'art de la joaillerie fine depuis 1998.</p><p class="fp-port" data-i18n="foot.port">◆ Projet Portfolio — Démonstration</p></div>
+      <div class="footer-cols">
+        <div class="fc"><strong data-i18n="foot.c1">Collections</strong><a href="catalogue_bijoux.html?cat=fiancailles" data-i18n="cat1.n">Bagues Fiançailles</a><a href="catalogue_bijoux.html?cat=mariage" data-i18n="cat2.n">Bijoux de Mariage</a><a href="catalogue_bijoux.html?cat=chaines" data-i18n="cat3.n">Chaînes</a></div>
+        <div class="fc"><strong data-i18n="foot.c2">Maison</strong><a href="index.html#about" data-i18n="nav.about">Histoire</a><a href="index.html#portfolio" data-i18n="nav.portfolio">Portfolio</a></div>
+        <div class="fc"><strong data-i18n="foot.c3">Infos</strong><a href="#" data-i18n="foot.cgv">CGV</a><a href="#" data-i18n="foot.priv">Confidentialité</a></div>
+      </div>
+    </div>
+    <div class="footer-bot"><p>© 2025 Éclat Royal — <span data-i18n="foot.rights">Tous droits réservés</span></p><p data-i18n="foot.made">Projet Portfolio · Développé avec 💜</p></div>
+  </div>
+</footer>
+<button class="btt" id="btt" aria-label="Haut de page">↑</button>
+<script src="script_bijoux.js"></script>
+</body>
+</html>

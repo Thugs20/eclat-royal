@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light" data-lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Éclat Royal — Maison de Joaillerie. Projet Portfolio."/>
+  <title>Éclat Royal — Maison de Joaillerie</title>
+  <link rel="stylesheet" href="css_bijoux.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Great+Vibes&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="c-dot" id="cDot"></div>
+<div class="c-ring" id="cRing"></div>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-gem">
+      <div class="gf f1"></div><div class="gf f2"></div>
+      <div class="gf f3"></div><div class="gf f4"></div>
+      <div class="gf f5"></div>
+    </div>
+    <p class="ld-name">Éclat Royal</p>
+    <p class="ld-sub">Maison de Joaillerie</p>
+  </div>
+</div>
+
+<!-- ═══ HEADER ═══ -->
+<header class="header" id="header">
+  <div class="hdr-bar">
+    <a class="logo" href="index.html">
+      <svg class="logo-ico" viewBox="0 0 28 24" fill="none">
+        <polygon points="14,1 27,7 27,17 14,23 1,17 1,7" stroke="url(#lg1)" stroke-width="1.5"/>
+        <line x1="1" y1="7" x2="27" y2="7" stroke="url(#lg1)" stroke-width="1"/>
+        <line x1="14" y1="1" x2="14" y2="7" stroke="url(#lg1)" stroke-width="1"/>
+        <defs><linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#7D4FFE"/><stop offset="100%" stop-color="#FF9CB6"/>
+        </linearGradient></defs>
+      </svg>
+      <span class="logo-name">Éclat Royal</span>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="d-nav" id="dNav">
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <a href="catalogue_bijoux.html" data-i18n="nav.catalogue">Catalogue</a>
+      <a href="#about" data-i18n="nav.about">Maison</a>
+      <a href="#savoir" data-i18n="nav.craft">Savoir-Faire</a>
+      <a href="#testi" data-i18n="nav.testi">Avis</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <!-- Desktop controls -->
+    <div class="d-ctrl" id="dCtrl">
+      <div class="lw" id="lwD">
+        <button class="lb" id="lbD"><span id="lfD">🇫🇷</span><span id="lcD">FR</span>
+          <svg class="arr" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.5"/></svg>
+        </button>
+        <div class="ldrop" id="ldropD">
+          <button class="lo active" data-lang="fr">🇫🇷 Français</button>
+          <button class="lo" data-lang="en">🇬🇧 English</button>
+          <button class="lo" data-lang="yo">🇳🇬 Yorùbá</button>
+          <button class="lo" data-lang="gn">🇧🇯 Goun</button>
+          <button class="lo" data-lang="es">🇪🇸 Español</button>
+          <button class="lo" data-lang="de">🇩🇪 Deutsch</button>
+        </div>
+      </div>
+      <button class="tb" id="tbD" aria-label="Thème"><span class="ts">☀️</span><span class="tm">🌙</span><span class="tk"></span></button>
+    </div>
+
+    <!-- Mobile controls (lang+theme in header) -->
+    <div class="m-ctrl" id="mCtrl">
+      <div class="lw" id="lwM2">
+        <button class="lb lb-sm" id="lbM2"><span id="lfM2">🇫🇷</span>
+          <svg class="arr" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.5"/></svg>
+        </button>
+        <div class="ldrop ldrop-down" id="ldropM2">
+          <button class="lo active" data-lang="fr">🇫🇷 Français</button>
+          <button class="lo" data-lang="en">🇬🇧 English</button>
+          <button class="lo" data-lang="yo">🇳🇬 Yorùbá</button>
+          <button class="lo" data-lang="gn">🇧🇯 Goun</button>
+          <button class="lo" data-lang="es">🇪🇸 Español</button>
+          <button class="lo" data-lang="de">🇩🇪 Deutsch</button>
+        </div>
+      </div>
+      <button class="tb tb-sm" id="tbM2" aria-label="Thème"><span class="ts">☀️</span><span class="tm">🌙</span><span class="tk"></span></button>
+    </div>
+
+    <!-- Burger -->
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile Drawer (nav only) -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drw-head">
+      <span class="logo-name" style="font-family:'DM Serif Display',serif">Menu</span>
+      <button class="drw-close" id="drwClose">✕</button>
+    </div>
+    <nav class="drw-nav">
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <a href="catalogue_bijoux.html" data-i18n="nav.catalogue">Catalogue</a>
+      <a href="#about" data-i18n="nav.about">Notre Maison</a>
+      <a href="#savoir" data-i18n="nav.craft">Savoir-Faire</a>
+      <a href="#testi" data-i18n="nav.testi">Avis</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <a href="#portfolio" data-i18n="nav.portfolio">Portfolio Dev</a>
+    </nav>
+  </div>
+  <div class="drw-overlay" id="drwOverlay"></div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="home">
+  <div class="hero-orbs" aria-hidden="true">
+    <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  </div>
+  <div class="hero-sparkles" id="sparkles" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <p class="hero-eye reveal-up" data-i18n="hero.eye">◆ Maison de Joaillerie depuis 1998</p>
+      <h1 class="hero-h1 reveal-up" style="--d:.12s">
+        <span data-i18n="hero.t1">L'éternité</span><br>
+        <em data-i18n="hero.t2">se porte au doigt</em>
+      </h1>
+      <p class="hero-p reveal-up" style="--d:.26s" data-i18n="hero.sub">Chaque bijou est une déclaration d'amour ciselée dans l'or — créé pour traverser les générations et sceller vos plus beaux moments.</p>
+      <div class="hero-btns reveal-up" style="--d:.4s">
+        <a href="catalogue_bijoux.html" class="btn btn-gem" data-i18n="hero.cta">Explorer nos bijoux</a>
+        <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Créer sur mesure</a>
+      </div>
+      <div class="hero-stats reveal-up" style="--d:.54s">
+        <div class="hs"><strong class="jcnt" data-target="2400">0</strong><sup>+</sup><span data-i18n="hs1">Bijoux créés</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs"><strong class="jcnt" data-target="26">0</strong><span data-i18n="hs2">Années d'art</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs"><strong class="jcnt" data-target="98">0</strong><sup>%</sup><span data-i18n="hs3">Satisfaction</span></div>
+      </div>
+    </div>
+    <div class="hero-vis reveal-right" style="--d:.2s">
+      <div class="hv-glow" aria-hidden="true"></div>
+      <div class="hv-frame">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=85" alt="Bague Éclat Royal" class="hv-img" loading="eager"/>
+        <div class="hv-overlay" aria-hidden="true"></div>
+      </div>
+      <div class="hv-pill pill-l">
+        <span>💎</span>
+        <div><strong data-i18n="hp1">Or 18 carats</strong><small data-i18n="hp1s">Diamants GIA</small></div>
+      </div>
+      <div class="hv-pill pill-r">
+        <span>🔒</span>
+        <div><strong data-i18n="hp2">Garantie vie</strong><small data-i18n="hp2s">Poinçon officiel</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RIBBON -->
+<div class="ribbon" aria-hidden="true">
+  <div class="rib-t">
+    <span>◆ Bagues Fiançailles</span><span>◆ Alliances Mariage</span><span>◆ Chaînes Diamants</span>
+    <span>◆ Colliers Or</span><span>◆ Bracelets Luxe</span><span>◆ Boucles d'Oreilles</span>
+    <span>◆ Chevalières</span><span>◆ Pendentifs</span><span>◆ Créations Sur Mesure</span>
+    <span>◆ Bagues Fiançailles</span><span>◆ Alliances Mariage</span><span>◆ Chaînes Diamants</span>
+    <span>◆ Colliers Or</span><span>◆ Bracelets Luxe</span><span>◆ Boucles d'Oreilles</span>
+    <span>◆ Chevalières</span><span>◆ Pendentifs</span><span>◆ Créations Sur Mesure</span>
+  </div>
+</div>
+
+<!-- ═══ CATEGORIES ═══ -->
+<section class="section" id="collections">
+  <div class="sec-hd">
+    <p class="sec-lbl reveal-up" data-i18n="cat.lbl">◆ Nos Catégories</p>
+    <h2 class="sec-ttl reveal-up" style="--d:.1s" data-i18n="cat.ttl">Trouvez votre bijou idéal</h2>
+    <p class="sec-sub reveal-up" style="--d:.2s" data-i18n="cat.sub">Naviguez par catégorie pour trouver exactement ce que vous cherchez.</p>
+  </div>
+  <div class="cats-grid">
+    <a href="catalogue_bijoux.html?cat=fiancailles" class="cat-card reveal-zoom" style="--d:.05s">
+      <div class="cat-img"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=75" alt="" loading="lazy"/><div class="cat-glow"></div></div>
+      <div class="cat-body"><div class="cat-ico">💍</div><h3 data-i18n="cat1.n">Bagues de Fiançailles</h3><p data-i18n="cat1.d">Solitaires, trilogy et pavage</p><span class="cat-cnt" data-i18n="cat1.c">24 pièces</span></div>
+    </a>
+    <a href="catalogue_bijoux.html?cat=mariage" class="cat-card reveal-zoom" style="--d:.1s">
+      <div class="cat-img"><img src="https://images.unsplash.com/photo-1573408301185-9519f94f7a2e?w=400&q=75" alt="" loading="lazy"/><div class="cat-glow"></div></div>
+      <div class="cat-body"><div class="cat-ico">💒</div><h3 data-i18n="cat2.n">Bijoux de Mariage</h3><p data-i18n="cat2.d">Alliances &amp; ensembles nuptiaux</p><span class="cat-cnt" data-i18n="cat2.c">18 pièces</span></div>
+    </a>
+    <a href="catalogue_bijoux.html?cat=chaines" class="cat-card reveal-zoom" style="--d:.15s">
+      <div class="cat-img"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&q=75" alt="" loading="lazy"/><div class="cat-glow"></div></div>
+      <div class="cat-body"><div class="cat-ico">✨</div><h3 data-i18n="cat3.n">Chaînes &amp; Colliers</h3><p data-i18n="cat3.d">Or, diamants &amp; pierres précieuses</p><span class="cat-cnt" data-i18n="cat3.c">31 pièces</span></div>
+    </a>
+    <a href="catalogue_bijoux.html?cat=bracelets" class="cat-card reveal-zoom" style="--d:.2s">
+      <div class="cat-img"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=75" alt="" loading="lazy"/><div class="cat-glow"></div></div>
+      <div class="cat-body"><div class="cat-ico">📿</div><h3 data-i18n="cat4.n">Bracelets</h3><p data-i18n="cat4.d">Joncs, tennis &amp; chaînes</p><span class="cat-cnt" data-i18n="cat4.c">22 pièces</span></div>
+    </a>
+    <a href="catalogue_bijoux.html?cat=oreilles" class="cat-card reveal-zoom" style="--d:.25s">
+      <div class="cat-img"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&q=75" alt="" loading="lazy"/><div class="cat-glow"></div></div>
+      <div class="cat-body"><div class="cat-ico">🌸</div><h3 data-i18n="cat5.n">Boucles d'Oreilles</h3><p data-i18n="cat5.d">Puces, créoles &amp; pendants</p><span class="cat-cnt" data-i18n="cat5.c">27 pièces</span></div>
+    </a>
+    <a href="catalogue_bijoux.html?cat=hommes" class="cat-card reveal-zoom" style="--d:.3s">
+      <div class="cat-img"><img src="https://images.unsplash.com/photo-1576022162879-d9be9e7a2882?w=400&q=75" alt="" loading="lazy"/><div class="cat-glow"></div></div>
+      <div class="cat-body"><div class="cat-ico">👑</div><h3 data-i18n="cat6.n">Collection Homme</h3><p data-i18n="cat6.d">Chevalières, chaînes &amp; bracelets</p><span class="cat-cnt" data-i18n="cat6.c">15 pièces</span></div>
+    </a>
+  </div>
+</section>
+
+<!-- ═══ PIÈCES VEDETTES ═══ -->
+<section class="section featured-sec" id="pieces">
+  <div class="sec-hd">
+    <p class="sec-lbl reveal-up" data-i18n="feat.lbl">◆ Pièces d'Exception</p>
+    <h2 class="sec-ttl reveal-up" style="--d:.1s" data-i18n="feat.ttl">Nos coups de cœur</h2>
+  </div>
+  <div class="feat-grid">
+    <div class="feat-card reveal-zoom" style="--d:.05s">
+      <div class="fc-img">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500&q=80" alt="" loading="lazy"/>
+        <div class="fc-badge" data-i18n="badge.new">Nouveau</div>
+        <div class="fc-acts">
+          <a href="detail_bijoux.html?id=1" class="fca-view" data-i18n="btn.view">Voir</a>
+          <button class="fca-wish" aria-label="Favoris">♡</button>
+        </div>
+      </div>
+      <div class="fc-body">
+        <p class="fc-cat" data-i18n="cat1.n">Bague de Fiançailles</p>
+        <h3 data-i18n="p1.n">Solitaire Éternité</h3>
+        <div class="fc-foot">
+          <span class="fc-price" data-i18n="p1.p">350 000 FCFA</span>
+          <a href="detail_bijoux.html?id=1" class="btn btn-gem btn-sm" data-i18n="btn.buy">Acheter</a>
+        </div>
+      </div>
+    </div>
+    <div class="feat-card reveal-zoom" style="--d:.1s">
+      <div class="fc-img">
+        <img src="https://images.unsplash.com/photo-1573408301185-9519f94f7a2e?w=500&q=80" alt="" loading="lazy"/>
+        <div class="fc-badge fc-hot" data-i18n="badge.hot">Bestseller</div>
+        <div class="fc-acts">
+          <a href="detail_bijoux.html?id=2" class="fca-view" data-i18n="btn.view">Voir</a>
+          <button class="fca-wish" aria-label="Favoris">♡</button>
+        </div>
+      </div>
+      <div class="fc-body">
+        <p class="fc-cat" data-i18n="cat2.n">Bijou de Mariage</p>
+        <h3 data-i18n="p2.n">Alliance Lumière Duo</h3>
+        <div class="fc-foot">
+          <span class="fc-price" data-i18n="p2.p">280 000 FCFA</span>
+          <a href="detail_bijoux.html?id=2" class="btn btn-gem btn-sm" data-i18n="btn.buy">Acheter</a>
+        </div>
+      </div>
+    </div>
+    <div class="feat-card reveal-zoom" style="--d:.15s">
+      <div class="fc-img">
+        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&q=80" alt="" loading="lazy"/>
+        <div class="fc-acts">
+          <a href="detail_bijoux.html?id=3" class="fca-view" data-i18n="btn.view">Voir</a>
+          <button class="fca-wish" aria-label="Favoris">♡</button>
+        </div>
+      </div>
+      <div class="fc-body">
+        <p class="fc-cat" data-i18n="cat3.n">Chaîne Diamants</p>
+        <h3 data-i18n="p3.n">Rivière de Diamants</h3>
+        <div class="fc-foot">
+          <span class="fc-price" data-i18n="p3.p">420 000 FCFA</span>
+          <a href="detail_bijoux.html?id=3" class="btn btn-gem btn-sm" data-i18n="btn.buy">Acheter</a>
+        </div>
+      </div>
+    </div>
+    <div class="feat-card reveal-zoom" style="--d:.2s">
+      <div class="fc-img">
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500&q=80" alt="" loading="lazy"/>
+        <div class="fc-badge fc-promo" data-i18n="badge.promo">-15%</div>
+        <div class="fc-acts">
+          <a href="detail_bijoux.html?id=4" class="fca-view" data-i18n="btn.view">Voir</a>
+          <button class="fca-wish" aria-label="Favoris">♡</button>
+        </div>
+      </div>
+      <div class="fc-body">
+        <p class="fc-cat" data-i18n="cat4.n">Bracelet</p>
+        <h3 data-i18n="p4.n">Jonc Royal Diamants</h3>
+        <div class="fc-foot">
+          <span class="fc-price"><s data-i18n="p4.old">260 000</s> <strong data-i18n="p4.p">221 000 FCFA</strong></span>
+          <a href="detail_bijoux.html?id=4" class="btn btn-gem btn-sm" data-i18n="btn.buy">Acheter</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="feat-cta reveal-up">
+    <a href="catalogue_bijoux.html" class="btn btn-gem btn-lg" data-i18n="feat.all">◆ Explorer tout le catalogue</a>
+  </div>
+</section>
+
+<!-- ═══ À PROPOS ═══ -->
+<section class="section about-sec" id="about">
+  <div class="about-imgs reveal-left">
+    <div class="about-mosaic">
+      <img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400&q=80" alt="" class="am1" loading="lazy"/>
+      <img src="https://images.unsplash.com/photo-1589128777073-263566ae5e4d?w=400&q=80" alt="" class="am2" loading="lazy"/>
+      <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=400&q=80" alt="" class="am3" loading="lazy"/>
+      <div class="about-qcard">
+        <div class="aq-gem" aria-hidden="true">◆</div>
+        <p data-i18n="about.q">"L'or est éternel. Nous lui donnons une âme."</p>
+      </div>
+    </div>
+  </div>
+  <div class="about-txt">
+    <p class="sec-lbl reveal-up" data-i18n="about.lbl">◆ Notre Maison</p>
+    <h2 class="sec-ttl reveal-up" style="--d:.1s" data-i18n="about.ttl">26 ans d'excellence joaillière</h2>
+    <p class="reveal-up" style="--d:.2s" data-i18n="about.p1">Fondée en 1998, Éclat Royal perpétue l'art du bijou fin avec passion. Chaque pièce est conçue et réalisée à la main par nos maîtres joailliers dans notre atelier.</p>
+    <p class="reveal-up" style="--d:.3s" data-i18n="about.p2">Nous ne vendons pas de simples bijoux — nous créons des héritages destinés à traverser les générations et à porter vos plus belles histoires.</p>
+    <div class="about-vals reveal-up" style="--d:.4s">
+      <div class="av">💎 <span data-i18n="av1">Diamants certifiés</span></div>
+      <div class="av">⚜️ <span data-i18n="av2">Or 18 &amp; 24 carats</span></div>
+      <div class="av">🔨 <span data-i18n="av3">Artisanat d'art</span></div>
+      <div class="av">✍️ <span data-i18n="av4">Sur mesure</span></div>
+    </div>
+    <a href="#contact" class="btn btn-gem reveal-up" style="--d:.5s" data-i18n="about.cta">Visiter notre atelier</a>
+  </div>
+</section>
+
+<!-- ═══ SAVOIR-FAIRE ═══ -->
+<section class="savoir-sec" id="savoir">
+  <div class="savoir-bg" aria-hidden="true"></div>
+  <div class="savoir-inner">
+    <p class="sec-lbl light reveal-up" data-i18n="sf.lbl">◆ Notre Savoir-Faire</p>
+    <h2 class="sec-ttl light reveal-up" style="--d:.1s" data-i18n="sf.ttl">De l'or brut au bijou éternel</h2>
+    <div class="sf-row">
+      <div class="sfs reveal-up" style="--d:.1s"><div class="sfs-n">01</div><div class="sfs-i">✏️</div><h3 data-i18n="sf1.t">Design</h3><p data-i18n="sf1.d">Votre vision prend forme avec nos joailliers designers experts.</p></div>
+      <div class="sfs-line" aria-hidden="true"></div>
+      <div class="sfs reveal-up" style="--d:.2s"><div class="sfs-n">02</div><div class="sfs-i">🔥</div><h3 data-i18n="sf2.t">Fonte</h3><p data-i18n="sf2.d">L'or pur est fondu et mis en forme par nos maîtres orfèvres.</p></div>
+      <div class="sfs-line" aria-hidden="true"></div>
+      <div class="sfs reveal-up" style="--d:.3s"><div class="sfs-n">03</div><div class="sfs-i">💎</div><h3 data-i18n="sf3.t">Sertissage</h3><p data-i18n="sf3.d">Chaque diamant est serti à la main avec précision absolue.</p></div>
+      <div class="sfs-line" aria-hidden="true"></div>
+      <div class="sfs reveal-up" style="--d:.4s"><div class="sfs-n">04</div><div class="sfs-i">✨</div><h3 data-i18n="sf4.t">Finition</h3><p data-i18n="sf4.d">Polissage, contrôle qualité et poinçonnage. Prêt pour l'éternité.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TÉMOIGNAGES ═══ -->
+<section class="section testi-sec" id="testi">
+  <div class="sec-hd">
+    <p class="sec-lbl reveal-up" data-i18n="testi.lbl">◆ Ils Nous Font Confiance</p>
+    <h2 class="sec-ttl reveal-up" style="--d:.1s" data-i18n="testi.ttl">Histoires d'amour gravées dans l'or</h2>
+  </div>
+  <div class="testi-outer">
+    <div class="testi-track" id="testiTrack">
+      <div class="tc"><div class="tc-stars">★★★★★</div><p data-i18n="t1.tx">"La bague de fiançailles est à couper le souffle. Éclat Royal a transformé ma demande en magie pure."</p><div class="tc-auth"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=75" alt="" loading="lazy"/><div><strong>Koffi A.</strong><span data-i18n="t1.s">Client depuis 3 ans</span></div></div></div>
+      <div class="tc"><div class="tc-stars">★★★★★</div><p data-i18n="t2.tx">"Nos alliances sur mesure sont absolument parfaites. La gravure, la finition… Exactement ce que nous voulions."</p><div class="tc-auth"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=75" alt="" loading="lazy"/><div><strong>Sophie &amp; Marc</strong><span data-i18n="t2.s">Mariés en 2023</span></div></div></div>
+      <div class="tc"><div class="tc-stars">★★★★★</div><p data-i18n="t3.tx">"Le collier rivière est une merveille. Chaque diamant brille d'une clarté incroyable."</p><div class="tc-auth"><img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=80&q=75" alt="" loading="lazy"/><div><strong>Aminata K.</strong><span data-i18n="t3.s">Cliente fidèle</span></div></div></div>
+      <div class="tc"><div class="tc-stars">★★★★★</div><p data-i18n="t4.tx">"La chevalière avec mes initiales est un chef-d'œuvre. L'équipe m'a conseillé avec excellence."</p><div class="tc-auth"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=75" alt="" loading="lazy"/><div><strong>Rodrigue M.</strong><span data-i18n="t4.s">Client depuis 5 ans</span></div></div></div>
+      <div class="tc"><div class="tc-stars">★★★★★</div><p data-i18n="t5.tx">"Leur atelier est une institution. La qualité est irréprochable. Je reviendrai toujours."</p><div class="tc-auth"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&q=75" alt="" loading="lazy"/><div><strong>Bénédicte T.</strong><span data-i18n="t5.s">Cliente depuis 2 ans</span></div></div></div>
+    </div>
+    <div class="testi-nav">
+      <button class="tn-btn" id="tPrev">←</button>
+      <div class="testi-dots" id="tDots"></div>
+      <button class="tn-btn" id="tNext">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO -->
+<div class="promo-strip reveal-up">
+  <div class="promo-inner">
+    <span class="pd" aria-hidden="true">◆</span>
+    <div><h3 data-i18n="promo.t">Offre Exclusive</h3><p data-i18n="promo.s">Gravure offerte sur toute alliance avec le code <strong>ECLAT2025</strong></p></div>
+    <a href="catalogue_bijoux.html" class="btn btn-wh" data-i18n="promo.c">J'en profite</a>
+    <span class="pd" aria-hidden="true">◆</span>
+  </div>
+</div>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="section" id="contact">
+  <div class="sec-hd">
+    <p class="sec-lbl reveal-up" data-i18n="con.lbl">◆ Contactez-Nous</p>
+    <h2 class="sec-ttl reveal-up" style="--d:.1s" data-i18n="con.ttl">Créons votre bijou ensemble</h2>
+  </div>
+  <div class="contact-wrap">
+    <div class="ci-col reveal-left">
+      <div class="ci"><div class="ci-ico">📍</div><div><strong data-i18n="ci.a">Adresse</strong><p>Avenue du Commerce, Cotonou, Bénin</p></div></div>
+      <div class="ci"><div class="ci-ico">📞</div><div><strong data-i18n="ci.p">Téléphone / WhatsApp</strong><p><a href="tel:+22997111111">+229 97 11 11 11</a></p></div></div>
+      <div class="ci"><div class="ci-ico">📧</div><div><strong data-i18n="ci.e">Email</strong><p><a href="/cdn-cgi/l/email-protection#a4c7cbcad0c5c7d0e4c1c7c8c5d089d6cbddc5c88ac6ce"><span class="__cf_email__" data-cfemail="b2d1dddcc6d3d1c6f2d7d1ded3c69fc0ddcbd3de9cd0d8">[email&#160;protected]</span></a></p></div></div>
+      <div class="ci"><div class="ci-ico">🕐</div><div><strong data-i18n="ci.h">Horaires</strong><p data-i18n="ci.h1">Lun–Sam : 9h – 19h</p><p data-i18n="ci.h2">Sur RDV le dimanche</p></div></div>
+      <div class="ci-soc">
+        <a href="#" class="csoc">Instagram</a><a href="#" class="csoc">Facebook</a>
+        <a href="#" class="csoc">WhatsApp</a><a href="#" class="csoc">Pinterest</a>
+      </div>
+    </div>
+    <form class="cform reveal-right" id="cForm" novalidate>
+      <div class="frow">
+        <div class="fg"><label data-i18n="f.nm">Prénom &amp; Nom</label><input type="text" required placeholder="Jean Dupont"/></div>
+        <div class="fg"><label data-i18n="f.em">Email</label><input type="email" required placeholder="jean@mail.com"/></div>
+      </div>
+      <div class="frow">
+        <div class="fg"><label data-i18n="f.ph">Téléphone</label><input type="tel" placeholder="+229 97 00 00 00"/></div>
+        <div class="fg"><label data-i18n="f.it">Type de bijou</label>
+          <select>
+            <option value="" data-i18n="f.sel">-- Choisir --</option>
+            <option data-i18n="cat1.n">Bague de Fiançailles</option>
+            <option data-i18n="cat2.n">Bijou de Mariage</option>
+            <option data-i18n="cat3.n">Chaîne &amp; Collier</option>
+            <option data-i18n="cat4.n">Bracelet</option>
+            <option data-i18n="cat5.n">Boucles d'Oreilles</option>
+            <option data-i18n="cat6.n">Collection Homme</option>
+          </select>
+        </div>
+      </div>
+      <div class="fg"><label data-i18n="f.ms">Message</label><textarea rows="4" placeholder="Décrivez votre bijou idéal..." data-i18n-ph="f.mp"></textarea></div>
+      <button type="submit" class="btn btn-gem" data-i18n="f.sb">Envoyer ma demande ◆</button>
+      <div class="form-ok" id="fOk" data-i18n="f.ok">✓ Merci ! Notre joaillier vous contacte sous 24h.</div>
+    </form>
+  </div>
+</section>
+
+<!-- ═══ PORTFOLIO DEV ═══ -->
+<section class="dev-sec" id="portfolio">
+  <div class="dev-bg" aria-hidden="true"></div>
+  <div class="dev-inner">
+    <div class="dev-pill reveal-up" data-i18n="dev.badge">◆ PROJET PORTFOLIO</div>
+    <h2 class="dev-ttl reveal-up" style="--d:.1s" data-i18n="dev.ttl">Réalisé par</h2>
+    <div class="dev-card reveal-up" style="--d:.2s">
+      <div class="dev-photo-col">
+        <!-- REMPLACER PAR VOTRE PHOTO -->
+        <div class="dev-ph-wrap" id="devAvatar">
+          <img src="images/Ma-photo.webp" alt="photo_dev">
+        </div>
+        <div class="dev-ring" aria-hidden="true"></div>
+      </div>
+      <div class="dev-txt-col">
+        <h3 class="dev-name">HOUETO René Fabrice</h3>
+        <p class="dev-role" data-i18n="dev.role">Développeur Web Full-stack</p>
+        <p class="dev-desc" data-i18n="dev.desc">Ce site multi-pages a été conçu et développé dans le cadre d'un projet portfolio démontrant des compétences en HTML5, CSS3 et JavaScript vanilla. Responsive, animations, 6 langues, KKiaPay Sandbox et mode clair/sombre.</p>
+        <div class="dev-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span><span>UI/UX</span><span>i18n</span><span>KKiaPay</span></div>
+        <div class="dev-links">
+          <a href="https://github.com/Thugs20/eclat-royal" class="dlk dlk-main" id="devGithub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="14"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/fabrice-rene-houeto" class="dlk" id="devLinkedin">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="14"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://hfrwebdesigner.vercel.app/" class="dlk" id="devPortfolio" data-i18n="dev.port">🌐 Portfolio</a>
+          <a href="mailto:fbrchoueto@gmail.com" class="dlk">✉️ Email</a>
+        </div>
+      </div>
+    </div>
+    <p class="dev-notice reveal-up" style="--d:.5s" data-i18n="dev.notice">⚠️ Ce site est un projet de démonstration réalisé à des fins de portfolio. Les images, prix et informations sont fictifs. La simulation KKiaPay Sandbox ne débite aucun montant réel.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-glow" aria-hidden="true"></div>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="fb">
+        <a class="logo" href="index.html">
+          <svg class="logo-ico" viewBox="0 0 28 24" fill="none">
+            <polygon points="14,1 27,7 27,17 14,23 1,17 1,7" stroke="url(#lgF)" stroke-width="1.5"/>
+            <defs><linearGradient id="lgF" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7D4FFE"/><stop offset="100%" stop-color="#FF9CB6"/></linearGradient></defs>
+          </svg>
+          <span class="logo-name">Éclat Royal</span>
+        </a>
+        <p data-i18n="foot.tg">L'art de la joaillerie fine depuis 1998.</p>
+        <p class="fp-port" data-i18n="foot.port">◆ Projet Portfolio — Démonstration</p>
+      </div>
+      <div class="footer-cols">
+        <div class="fc">
+          <strong data-i18n="foot.c1">Collections</strong>
+          <a href="catalogue_bijoux.html?cat=fiancailles" data-i18n="cat1.n">Bagues Fiançailles</a>
+          <a href="catalogue_bijoux.html?cat=mariage" data-i18n="cat2.n">Bijoux de Mariage</a>
+          <a href="catalogue_bijoux.html?cat=chaines" data-i18n="cat3.n">Chaînes &amp; Colliers</a>
+          <a href="catalogue_bijoux.html?cat=bracelets" data-i18n="cat4.n">Bracelets</a>
+        </div>
+        <div class="fc">
+          <strong data-i18n="foot.c2">Maison</strong>
+          <a href="#about" data-i18n="nav.about">Notre Histoire</a>
+          <a href="#savoir" data-i18n="nav.craft">Savoir-Faire</a>
+          <a href="catalogue_bijoux.html" data-i18n="nav.catalogue">Catalogue</a>
+          <a href="#portfolio" data-i18n="nav.portfolio">Portfolio Dev</a>
+        </div>
+        <div class="fc">
+          <strong data-i18n="foot.c3">Infos</strong>
+          <a href="#" data-i18n="foot.cgv">CGV</a>
+          <a href="#" data-i18n="foot.priv">Confidentialité</a>
+          <a href="#" data-i18n="foot.cert">Certifications</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <p>© 2025 Éclat Royal — <span data-i18n="foot.rights">Tous droits réservés</span></p>
+      <p data-i18n="foot.made">Projet Portfolio · Développé avec 💜</p>
+    </div>
+  </div>
+</footer>
+
+<button class="btt" id="btt" aria-label="Haut de page">↑</button>
+<script src="script_bijoux.js"></script>
+</body>
+</html>
